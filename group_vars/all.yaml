@@ -1,0 +1,9 @@
+MONGODB_HOST: mongodb-{{env}}.matamma.online
+REDIS_HOST: redis-{{env}}.matamma.online
+MYSQL_HOST: mysql-{{env}}.matamma.online 
+RABBITMQ_HOST: rabbitmq-{{env}}.matamma.online 
+CATALOGUE_HOST: catalogue-{{env}}.matamma.online
+USER_HOST: user-{{env}}.matamma.online
+CART_HOST: cart-{{env}}.matamma.online
+SHIPPING_HOST: shipping-{{env}}.matamma.online
+PAYMENT_HOST: payment-{{env}}.matamma.online
